@@ -43,13 +43,3 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/contributions.svg" width="100%" alt="Contributions in the last year">
 </p>
-
-<details>
-<summary><b>What building pidash taught me</b></summary>
-<br>
-
-Most of the hard problems weren't the metrics. They were the boring infrastructure around them: getting a dev tunnel to survive flaky mobile networks, making a polling loop that fails gracefully instead of just hanging, and matching a design system across a web app and a native app so neither feels like the "cheap" version.
-
-</details>
-
-**Open to full-time roles and internships in cyber security and AI/ML engineering.** I like problems where something is actually broken and I have to find out why. Based in Dublin, open to remote.
