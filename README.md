@@ -26,13 +26,28 @@
   <a href="https://github.com/worstpoetGIT/yum-yum"><img src="assets/m3/yum-yum.svg" width="100%" alt="Yum Yum: paste a cooking video, get a complete recipe with every spice named"></a>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/section-popular.svg" width="100%" alt="Popular repositories">
+</p>
+
+<p align="center">
+  <a href="https://github.com/worstpoetGIT/hyprland-dotfiles"><img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/repo-hyprland-dotfiles.svg" width="49%" alt="hyprland-dotfiles"></a>
+  <a href="https://github.com/worstpoetGIT/dollar-q"><img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/repo-dollar-q.svg" width="49%" alt="dollar-q"></a>
+  <a href="https://github.com/worstpoetGIT/ImageFetchAPI"><img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/repo-ImageFetchAPI.svg" width="49%" alt="ImageFetchAPI"></a>
+  <a href="https://github.com/worstpoetGIT/Crystal-Hunt"><img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/repo-Crystal-Hunt.svg" width="49%" alt="Crystal-Hunt"></a>
+  <a href="https://github.com/worstpoetGIT/portfolio"><img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/repo-portfolio.svg" width="49%" alt="portfolio"></a>
+  <a href="https://github.com/worstpoetGIT/accent-picker"><img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/repo-accent-picker.svg" width="49%" alt="accent-picker"></a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/contributions.svg" width="100%" alt="Contributions in the last year">
+</p>
+
 <details>
 <summary><b>What building pidash taught me</b></summary>
 <br>
 
 Most of the hard problems weren't the metrics. They were the boring infrastructure around them: getting a dev tunnel to survive flaky mobile networks, making a polling loop that fails gracefully instead of just hanging, and matching a design system across a web app and a native app so neither feels like the "cheap" version.
-
-Also on my GitHub: [`hyprland-dotfiles`](https://github.com/worstpoetGIT/hyprland-dotfiles), my desktop config.
 
 </details>
 
