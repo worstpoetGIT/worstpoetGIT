@@ -32,9 +32,6 @@
 
 <!--repos:start (filled by the Pi, do not edit between these lines)-->
 <p align="center">
-  <a href="https://github.com/worstpoetGIT/yum-yum"><img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/repo-yum-yum.svg" width="49%" alt="yum-yum"></a>
-  <a href="https://github.com/worstpoetGIT/dollar-q"><img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/repo-dollar-q.svg" width="49%" alt="dollar-q"></a>
-  <a href="https://github.com/worstpoetGIT/firmware"><img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/repo-firmware.svg" width="49%" alt="firmware"></a>
   <a href="https://github.com/worstpoetGIT/accent-picker"><img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/repo-accent-picker.svg" width="49%" alt="accent-picker"></a>
   <a href="https://github.com/worstpoetGIT/portfolio"><img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/repo-portfolio.svg" width="49%" alt="portfolio"></a>
   <a href="https://github.com/worstpoetGIT/worstpoetGIT"><img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/repo-worstpoetGIT.svg" width="49%" alt="worstpoetGIT"></a>
