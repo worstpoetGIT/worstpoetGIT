@@ -43,3 +43,5 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/contributions.svg" width="100%" alt="Contributions in the last year">
 </p>
+
+**Open to full-time roles and internships in cyber security and AI/ML engineering.** I like problems where something is actually broken and I have to find out why. Based in Dublin, open to remote.
