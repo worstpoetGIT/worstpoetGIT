@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/stack.svg" width="100%" alt="Tech stack: Python, Linux, Shell, JavaScript, React, Java">
+  <img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/stack.svg" width="100%" alt="Tech stack: Python, Linux, Shell, JavaScript, React, Java, Swift">
 </p>
 
 <p align="center">
