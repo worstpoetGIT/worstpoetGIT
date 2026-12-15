@@ -32,6 +32,7 @@
 
 <!--repos:start (filled by the Pi, do not edit between these lines)-->
 <p align="center">
+  <a href="https://github.com/worstpoetGIT/job-seeker-app"><img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/repo-job-seeker-app.svg" width="49%" alt="job-seeker-app"></a>
   <a href="https://github.com/worstpoetGIT/accent-picker"><img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/repo-accent-picker.svg" width="49%" alt="accent-picker"></a>
   <a href="https://github.com/worstpoetGIT/portfolio"><img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/repo-portfolio.svg" width="49%" alt="portfolio"></a>
   <a href="https://github.com/worstpoetGIT/worstpoetGIT"><img src="https://raw.githubusercontent.com/worstpoetGIT/worstpoetGIT/stats/repo-worstpoetGIT.svg" width="49%" alt="worstpoetGIT"></a>
